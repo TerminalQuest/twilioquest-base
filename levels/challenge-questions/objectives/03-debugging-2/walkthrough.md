@@ -1,6 +1,6 @@
 # Helpful Resources
 
-Here are some links that could help you with hacking this terminal. Be sure to stop by the TerminalQuest Discord if you need further assistance!
+Here are some links that could help you with hacking this terminal. Be sure to stop by the [TerminalQuest Discord](https://discord.gg/3GVB9YbMD) if you need further assistance!
 
 ## Links
 
