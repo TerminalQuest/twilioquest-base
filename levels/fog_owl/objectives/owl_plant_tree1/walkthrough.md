@@ -1,6 +1,6 @@
 # Plant a Tree!
 
-You can [support reforestation efforts in Australia](https://twil.io/tq-trees) by playing TwilioQuest. For the first 10,000 players who complete this objective (and others like it scattered throughout the game), Twilio will donate $1.00 to plant a tree. So far, TwilioQuest players have planted thousands of trees!
+You can [support reforestation efforts in Australia](https://twil.io/tq-trees) by playing TerminalQuest. For the first 10,000 players who complete this objective (and others like it scattered throughout the game), Twilio will donate $1.00 to plant a tree. So far, TerminalQuest players have planted thousands of trees!
 
 All you need to do to plant one more is click *HACK*.
 
